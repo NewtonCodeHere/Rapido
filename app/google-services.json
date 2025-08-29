@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "410314384266",
+    "firebase_url": "https://rapido-99f9f-default-rtdb.firebaseio.com",
+    "project_id": "rapido-99f9f",
+    "storage_bucket": "rapido-99f9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410314384266:android:122a3926337023fbc79e73",
+        "android_client_info": {
+          "package_name": "com.example.nath_rapido"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLOrgxnN8LUzuLy1HpEU5eZnWDMpq7-ZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Nath_Rapido</string>
+    <string-array name="vehicle_types">
+        <item>Bike</item>
+        <item>Auto</item>
+        <item>Car</item>
+    </string-array>
+    <string-array name="cities">
+        <item>Select Native</item>
+        <item>Bangalore</item>
+        <item>Hyderabad</item>
+        <item>Chennai</item>
+        <item>Mumbai</item>
+    </string-array>
+
+    <string-array name="vehicles">
+        <item>Select Vechile</item>
+        <item>Bike</item>
+        <item>Auto</item>
+        <item>Car</item>
+    </string-array>
+
+    <!-- Places Management Strings -->
+    <string name="places_management">Places Management</string>
+    <string name="add_edit_place">Add/Edit</string>
+    <string name="search_places">Search</string>
+    <string name="add_new_place">Add New Place</string>
+    <string name="edit_place">Edit Place</string>
+    <string name="place_name">Place Name</string>
+    <string name="address">Address</string>
+    <string name="category">Category</string>
+    <string name="description">Description</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="website">Website</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <string name="search">Search</string>
+    <string name="all_places">All Places</string>
+    <string name="no_places_found">No places found</string>
+    <string name="try_different_keywords">Try searching with different keywords</string>
+    <string name="delete_place">Delete Place</string>
+    <string name="delete_confirmation">Are you sure you want to delete this place?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="edit">Edit</string>
+    <string name="place_details">Place Details</string>
+</resources>
+
+
